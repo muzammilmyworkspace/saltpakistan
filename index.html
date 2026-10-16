@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SALT Pakistan · Enjoy the Little Things</title>
+  <meta name="description" content="SALT: Wagyu burgers, sliders, shakes and coffee since 2005, now in Lahore. Order online for delivery or pick-up from DHA Phase 3, Gulberg 3 and DHA Phase 6." />
+  <meta name="theme-color" content="#f4f1ea" />
+  <link rel="icon" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=Caveat:wght@600&family=Space+Mono:wght@400;700&display=swap" media="print" onload="this.media='all'" />
+  <link rel="preload" as="image" href="assets/img/mascot.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= LOADER: the shaker shakes, grains fall ================= -->
+  <div class="loader" aria-hidden="true">
+    <img class="ld-mascot" src="assets/img/mascot.png" alt="" />
+    <canvas class="ld-grains"></canvas>
+    <p class="ld-word"><span>S</span><span>A</span><span>L</span><span>T</span></p>
+    <p class="ld-sub">adding a pinch…</p>
+  </div>
+
+  <canvas class="sprinkle" aria-hidden="true"></canvas>
+
+  <!-- ================= HEADER (always visible) ================= -->
+  <header class="nav">
+    <a href="#top" class="brand" aria-label="SALT home"><b>SALT</b><span>سولت</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#story">Our story</a>
+      <a href="#coffee">Coffee card</a>
+      <a href="#family">Salt family</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="nav-right">
+      <a href="tel:03041117258" class="nav-call">0304 111 7258</a>
+      <a href="https://order.saltpakistan.pk/" target="_blank" rel="noopener" class="btn btn-ink sm"><span>Order now</span><i>→</i></a>
+      <button class="nav-menu" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </header>
+  <div class="menu-sheet">
+    <a href="#menu">Menu</a><a href="#story">Our story</a><a href="#coffee">Coffee card</a><a href="#family">Salt family</a><a href="#events">Events</a><a href="#visit">Visit us</a>
+    <a href="https://order.saltpakistan.pk/" target="_blank" rel="noopener" class="btn btn-ink"><span>Order now</span><i>→</i></a>
+  </div>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero-stripes" aria-hidden="true"></div>
+      <h1 class="hero-h" aria-label="Enjoy the little things">
+        <span class="hl"><span>Enjoy the</span></span>
+        <span class="hl"><span>little things<em>!</em></span></span>
+      </h1>
+      <div class="surf" aria-hidden="true">
+        <svg class="wave" viewBox="0 0 1600 300" preserveAspectRatio="none"><path class="wv1" /><path class="wv2" /><path class="wv3" /></svg>
+        <div class="rider"><img class="mascot" src="assets/img/mascot.png" alt="SALT's mascot, a salt shaker in sunglasses, surfing" /><span class="shadow"></span></div>
+        <span class="bubble">psst… click anywhere for a pinch of salt</span>
+      </div>
+      <div class="hero-row">
+        <p class="hero-p">Wagyu burgers, crispy chicken, sliders, Lotus shakes and Italian-roasted coffee. Seasoned since <b>2005</b>, now made in <b>Lahore</b>.</p>
+        <div class="hero-ctas">
+          <a href="https://order.saltpakistan.pk/" target="_blank" rel="noopener" class="btn btn-ink lg magnetic"><span>Order now</span><i>→</i></a>
+          <a href="#menu" class="btn btn-line lg magnetic"><span>See the menu</span></a>
+        </div>
+      </div>
+      <div class="hero-stamp" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><defs><path id="ring" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0" /></defs><text><textPath href="#ring">SINCE 2005 · WAGYU · SINCE 2005 · WAGYU · </textPath></text></svg>
+        <img src="assets/img/logo-circle.png" alt="" />
+      </div>
+    </section>
+
+    <!-- ================= TICKER ================= -->
+    <div class="ticker-clip"><div class="ticker" aria-label="Where SALT serves"><div class="tk-track">
+      <span>Middle East</span><i>✱</i><span>United Kingdom</span><i>✱</i><span>Hungary</span><i>✱</i><span>Pakistan</span><i>✱</i><span>Since 2005</span><i>✱</i><span>Premium Wagyu</span><i>✱</i>
+      <span>Middle East</span><i>✱</i><span>United Kingdom</span><i>✱</i><span>Hungary</span><i>✱</i><span>Pakistan</span><i>✱</i><span>Since 2005</span><i>✱</i><span>Premium Wagyu</span><i>✱</i>
+    </div></div></div>
+
+    <!-- ================= THE PINCH (pinned) ================= -->
+    <section class="pinch" id="story">
+      <div class="pinch-stage">
+        <canvas class="pile" aria-hidden="true"></canvas>
+        <div class="pinch-shaker" aria-hidden="true"><img src="assets/img/mascot.png" alt="" /></div>
+        <div class="pinch-copy">
+          <p class="kick">Our story</p>
+          <h2 class="pinch-h"><span class="pl">It started with</span><span class="pl"><em>one pinch.</em></span></h2>
+          <div class="pinch-lines">
+            <p class="pln"><b>2005.</b> A food truck, a grill and a stubborn idea: burgers made from the finest ingredients, including premium Wagyu beef.</p>
+            <p class="pln"><b>Then the world.</b> The Middle East, the United Kingdom, Hungary. Same truck spirit, every time.</p>
+            <p class="pln"><b>Now, Pakistan.</b> Our signature flavours, made for a vibrant, food-loving community. Welcome to the SALT family.</p>
+          </div>
+        </div>
+        <div class="pinch-count"><b class="pc-n">0</b><span>grains of salt and counting</span></div>
+      </div>
+    </section>
+
+    <!-- ================= MENU: the truck window ================= -->
+    <section class="menu" id="menu">
+      <div class="menu-head">
+        <p class="kick">The menu</p>
+        <h2 class="h2">Open the window.<br /><em>Pick your pinch.</em></h2>
+      </div>
+      <div class="truck">
+        <img class="truck-art" src="assets/img/airstream.png" alt="SALT's Airstream food truck" />
+        <div class="window">
+          <div class="shutter" aria-hidden="true"><span>WE'RE OPEN</span></div>
+          <div class="board">
+            <div class="tabs" role="tablist">
+              <button role="tab" class="on" data-t="beef">Beef</button><button role="tab" data-t="chicken">Chicken</button><button role="tab" data-t="sliders">Sliders</button><button role="tab" data-t="shakes">Shakes</button><button role="tab" data-t="coffee">Coffee</button>
+            </div>
+            <div class="items"></div>
+          </div>
+        </div>
+      </div>
+      <p class="menu-note">Full menu, prices and deals are live on our ordering site. <a href="https://order.saltpakistan.pk/" target="_blank" rel="noopener">Order now →</a></p>
+    </section>
+
+    <!-- ================= VALUES / VISION ================= -->
+    <section class="values">
+      <article class="val v1"><span class="v-n">01</span><h3>Our values</h3><p>We strive to evoke emotions, foster meaningful connections and nurture relationships, all through the power of exceptional food and shared experiences.</p></article>
+      <article class="val v2"><span class="v-n">02</span><h3>Our vision</h3><p>SALT is more than a dining experience. It's a destination, your go-to spot in any country where we're proud to serve.</p></article>
+      <article class="val v3"><span class="v-n">03</span><h3>The little things</h3><p>The toast on the bun. The crunch on the chicken. The pinch of salt that makes it all taste like more. That's the whole philosophy.</p></article>
+    </section>
+
+    <!-- ================= COFFEE CARD ================= -->
+    <section class="coffee" id="coffee">
+      <div class="coffee-head">
+        <p class="kick light">SALT coffee card</p>
+        <h2 class="h2">Any coffee.<br /><em>Any time.</em></h2>
+        <p class="sub light">Italian-roasted beans, state-of-the-art machines. One card, redeemable at every SALT location. Every coffee works out to PKR 500.</p>
+      </div>
+      <div class="cards">
+        <article class="cc" data-holes="5"><header><small>Basic</small><b>PKR 2,500</b></header><div class="holes"></div><p>5 handcrafted coffees</p><a href="https://merchandise.saltpakistan.pk/" target="_blank" rel="noopener" class="btn btn-paper"><span>Get Basic</span><i>→</i></a></article>
+        <article class="cc hot" data-holes="15"><span class="cc-tag">Most coffee-ish</span><header><small>Standard</small><b>PKR 7,500</b></header><div class="holes"></div><p>15 handcrafted coffees</p><a href="https://merchandise.saltpakistan.pk/" target="_blank" rel="noopener" class="btn btn-orange"><span>Get Standard</span><i>→</i></a></article>
+        <article class="cc" data-holes="30"><header><small>Premium</small><b>PKR 15,000</b></header><div class="holes"></div><p>30 handcrafted coffees</p><a href="https://merchandise.saltpakistan.pk/" target="_blank" rel="noopener" class="btn btn-paper"><span>Get Premium</span><i>→</i></a></article>
+      </div>
+      <p class="coffee-fine">Any drink, hot or cold · Use at any SALT location · Expires 60 days after first use · Delivered by courier in 2 working days · Perfect for gifting</p>
+    </section>
+
+    <!-- ================= SALT FAMILY ================= -->
+    <section class="family" id="family">
+      <div class="fam-head">
+        <p class="kick">The SALT family</p>
+        <h2 class="h2">More than<br /><em>a burger.</em></h2>
+      </div>
+      <div class="fam">
+        <a class="fm" href="https://saltpakistan.pk/" target="_blank" rel="noopener"><span class="fm-img"><img src="assets/img/camp.webp" alt="SALT Camp" loading="lazy" /></span><h3>Salt Camp</h3><p>Nights under the stars, the SALT way.</p></a>
+        <a class="fm" href="https://saltpakistan.pk/" target="_blank" rel="noopener"><span class="fm-img"><img src="assets/img/little.webp" alt="Little Salter" loading="lazy" /></span><h3>Little Salter</h3><p>For the smallest members of the family.</p></a>
+        <a class="fm" href="https://saltpakistan.pk/" target="_blank" rel="noopener"><span class="fm-img"><img src="assets/img/club.webp" alt="Salter Club" loading="lazy" /></span><h3>Salter Club</h3><p>The regulars. The insiders. The club.</p></a>
+      </div>
+    </section>
+
+    <!-- ================= EVENTS (truck drives in) ================= -->
+    <section class="events" id="events">
+      <div class="road" aria-hidden="true"><img class="drive" src="assets/img/airstream.png" alt="" /><span class="dust"></span></div>
+      <div class="ev-copy">
+        <p class="kick">Book your event</p>
+        <h2 class="h2">We'll bring<br /><em>the truck.</em></h2>
+        <p class="sub">Birthdays, office days, weddings, launches. From planning to execution, we tailor every detail so you only have to enjoy the little things.</p>
+        <div class="hero-ctas"><a href="tel:03041117258" class="btn btn-ink lg magnetic"><span>Book your event</span><i>→</i></a><a href="https://order.saltpakistan.pk/" target="_blank" rel="noopener" class="btn btn-line lg magnetic"><span>Order for a crowd</span></a></div>
+      </div>
+    </section>
+
+    <!-- ================= VISIT ================= -->
+    <section class="visit" id="visit">
+      <div class="visit-head">
+        <p class="kick">Find a SALT</p>
+        <h2 class="h2">Three trucks' worth<br /><em>of Lahore.</em></h2>
+      </div>
+      <div class="spots">
+        <a class="spot" href="https://www.google.com/maps/search/?api=1&query=31.473809,74.378537" target="_blank" rel="noopener"><span class="sp-n">01</span><h3>DHA Phase 3</h3><p>Z Block, Lahore</p><span class="sp-go">Directions ↗</span></a>
+        <a class="spot" href="https://www.google.com/maps/search/?api=1&query=31.527708,74.360096" target="_blank" rel="noopener"><span class="sp-n">02</span><h3>Gulberg III</h3><p>Lahore</p><span class="sp-go">Directions ↗</span></a>
+        <a class="spot" href="https://www.google.com/maps/search/?api=1&query=31.481286,74.451892" target="_blank" rel="noopener"><span class="sp-n">03</span><h3>DHA Phase 6</h3><p>Lahore</p><span class="sp-go">Directions ↗</span></a>
+        <a class="spot spot-ink" href="https://order.saltpakistan.pk/" target="_blank" rel="noopener"><span class="sp-n">✱</span><h3>DIY Kit</h3><p>Nationwide delivery. Build SALT at home.</p><span class="sp-go">Order a kit ↗</span></a>
+      </div>
+      <div class="order-modes"><span>Delivery</span><span>Pick-up</span><span>DIY Kit</span><a href="https://order.saltpakistan.pk/" target="_blank" rel="noopener" class="btn btn-ink lg magnetic"><span>Start your order</span><i>→</i></a></div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="foot">
+    <div class="foot-mascot" aria-hidden="true"><img src="assets/img/mascot.png" alt="" /></div>
+    <div class="foot-cta"><h2>Hungry?<br /><em>Good.</em></h2><a href="https://order.saltpakistan.pk/" target="_blank" rel="noopener" class="btn btn-orange lg magnetic"><span>Order now</span><i>→</i></a></div>
+    <div class="ft-grid">
+      <div><img class="ft-logo" src="assets/img/logo-circle.png" alt="SALT" loading="lazy" /><p>Burgers, sliders, shakes and coffee since 2005. Middle East · United Kingdom · Hungary · Pakistan.</p></div>
+      <nav><p>Eat</p><a href="https://order.saltpakistan.pk/" target="_blank" rel="noopener">Order online</a><a href="#menu">Menu</a><a href="https://merchandise.saltpakistan.pk/" target="_blank" rel="noopener">Coffee card</a><a href="#events">Book an event</a></nav>
+      <nav><p>Family</p><a href="#family">Salt Camp</a><a href="#family">Little Salter</a><a href="#family">Salter Club</a></nav>
+      <nav><p>Talk to us</p><a href="tel:03041117258">0304 111 7258</a><a href="https://saltpakistan.pk/" target="_blank" rel="noopener">saltpakistan.pk</a><a href="#visit">Find a SALT</a></nav>
+    </div>
+    <div class="ft-word" aria-hidden="true">SALT</div>
+    <div class="ft-row"><span>© 2026 Z.H. Cuisines Pvt. Limited. All rights reserved.</span><span>Enjoy the little things ✱</span><button class="to-top" aria-label="Back to top">↑</button></div>
+  </footer>
+
+  <div class="buddy" aria-hidden="true"><div class="buddy-in"><img src="assets/img/mascot.png" alt="" /></div><span class="buddy-say"></span></div>
+  <a class="fab" href="https://order.saltpakistan.pk/" target="_blank" rel="noopener" aria-label="Order now"><img src="assets/img/mascot.png" alt="" /><span>Order now</span></a>
+
+  <script>
+    window.__rescue = function () { document.documentElement.classList.add('rescued'); var l = document.querySelector('.loader'); if (l) l.remove(); document.documentElement.style.overflow = ''; document.querySelectorAll('[style]').forEach(function (e) { if (e.closest('svg')) return; e.style.opacity = ''; e.style.visibility = ''; }); };
+    window.addEventListener('error', function (e) { if (e.target && e.target.tagName === 'SCRIPT') window.__rescue(); }, true);
+    setTimeout(function () { if (!window.gsap) window.__rescue(); }, 7000);
+    setTimeout(function () { if (document.querySelector('.loader')) window.__rescue(); }, 14000);
+  </script>
+  <script src="assets/js/gsap.min.js"></script>
+  <script src="assets/js/ScrollTrigger.min.js"></script>
+  <script src="assets/js/lenis.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
